@@ -1,0 +1,3 @@
+# Local test output from running the collector
+out/
+*.html
