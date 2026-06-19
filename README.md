@@ -40,7 +40,7 @@ powershell -ExecutionPolicy Bypass -File .\mirrord-diagnostics.ps1 [-TargetProce
 
 | Parameter        | Default        | Description                                                       |
 | ---------------- | -------------- | ----------------------------------------------------------------- |
-| `-OutputPath`    | Desktop        | Folder (or full `.html` path) for the report.                     |
+| `-OutputPath`    | Current dir    | Folder (or full `.html` path) for the report.                     |
 | `-TargetProcess` | _(none)_       | App run under mirrord; checks whether the layer DLL is loaded.    |
 | `-NoOpen`        | _(off)_        | Don't open the report in a browser when finished.                 |
 

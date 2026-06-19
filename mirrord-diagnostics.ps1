@@ -15,7 +15,7 @@
     file. Review it before sharing.
 
 .PARAMETER OutputPath
-    Folder (or full .html path) for the report. Defaults to the Desktop.
+    Folder (or full .html path) for the report. Defaults to the current directory.
 
 .PARAMETER TargetProcess
     Optional. Name (e.g. "node") or PID of the program you run under mirrord. When given, the
@@ -33,14 +33,14 @@
 
 [CmdletBinding()]
 param(
-    [string]$OutputPath = "$env:USERPROFILE\Desktop",
+    [string]$OutputPath = (Get-Location).Path,
     [string]$TargetProcess,
     [switch]$NoOpen
 )
 
 $ErrorActionPreference = 'Continue'
 $ProgressPreference = 'SilentlyContinue'
-$ScriptVersion = '1.0.1'
+$ScriptVersion = '1.0.2'
 $LayerDllName = 'mirrord_layer_win.dll'
 
 # ---------------------------------------------------------------------------------------------------
