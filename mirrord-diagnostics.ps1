@@ -40,7 +40,7 @@ param(
 
 $ErrorActionPreference = 'Continue'
 $ProgressPreference = 'SilentlyContinue'
-$ScriptVersion = '1.0.0'
+$ScriptVersion = '1.0.1'
 $LayerDllName = 'mirrord_layer_win.dll'
 
 # ---------------------------------------------------------------------------------------------------
@@ -107,6 +107,10 @@ $SecuritySignatures = [ordered]@{
     'Check Point Harmony'                         = @('tracsrvwrapper', 'cpda', 'checkpoint')
     'Fortinet FortiClient'                        = @('forticlient', 'fortitray', 'fortishield', 'fortimon', 'fcappdb')
     'WatchGuard'                                  = @('watchguard', 'wgcsc')
+    'Avecto / BeyondTrust Privilege Management'   = @('avecto', 'beyondtrust', 'defendpoint', 'pghook', 'pgdriver', 'pgservice', 'pgsystemtray', 'privilegeguard')
+    'Cisco / Duo / Umbrella'                      = @('csc_ui', 'acumbrellaagent', 'swgagent', 'duo')
+    'Zscaler'                                     = @('zscaler', 'zsatray', 'zsaservice')
+    'Ivanti / AppSense'                           = @('ivanti', 'appsense', 'emcoreservice', 'emsystem')
 }
 
 # ---------------------------------------------------------------------------------------------------
